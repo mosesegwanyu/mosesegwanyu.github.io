@@ -81,5 +81,5 @@ footer a { color: #424245; }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 .help-hero h1.wide { max-width: 14ch; }
 
-.hero-logo { display: block; width: 168px; height: auto; margin: 0 auto 28px; }
-@media (max-width: 600px) { .hero-logo { width: 140px; } }
+.hero-logo { display: block; width: 104px; height: auto; margin: 0 auto 24px; }
+@media (max-width: 600px) { .hero-logo { width: 88px; } }
